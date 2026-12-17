@@ -129,7 +129,7 @@ type CreateTuple<L, V = string> =
               return ok(val + ' string')
           }
         })
-    });
+    })();
 
     (function it(_ = 'Infers new err type when returning both Ok and Err') {
       interface MyError { 
