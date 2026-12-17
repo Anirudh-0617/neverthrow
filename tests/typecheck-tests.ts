@@ -284,7 +284,7 @@ type CreateTuple<L, V = string> =
         return ok('yo')
       })
     });
-  });
+  })();
 
   (function describe(_ = 'orElse') {
     (function it(_ = 'the type of the argument is the error type of the result') {
