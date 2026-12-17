@@ -149,7 +149,7 @@ type CreateTuple<L, V = string> =
               return err({ stack: '/blah', code: 500 })
           }
         })
-    });
+    })();
 
     (function it(_ = 'allows specifying the E and T types explicitly') {
       type Expectation = Result<'yo', number>
