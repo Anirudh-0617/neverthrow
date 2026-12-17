@@ -52,7 +52,7 @@ type CreateTuple<L, V = string> =
 
       const result: Expectation = ok<number, MyError>(123)
         .andThen((val) => err<string, MyError>({ stack: '/blah', code: 500 }))
-    });
+    })();
 
     (function it(_ = 'Creates a union of error types for disjoint types') {
       interface MyError { 
