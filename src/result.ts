@@ -396,8 +396,9 @@ export class Ok<T, E> implements IResult<T, E> {
 
   safeUnwrap(): Generator<Err<never, E>, T> {
     const value = this.value
-    /* eslint-disable-next-line require-yield */
     return (function* () {
+      // delegating to an empty iterable yields nothing, keeping the Ok result a no-op in safeTry
+      yield* []
       return value
     })()
   }
