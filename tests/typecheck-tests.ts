@@ -157,7 +157,7 @@ type CreateTuple<L, V = string> =
       const result: Expectation = ok(123).andThen<'yo', number>(val => {
         return ok('yo')
       })
-    });
+    })();
   });
 
   (function describe(_ = 'andThrough') {
