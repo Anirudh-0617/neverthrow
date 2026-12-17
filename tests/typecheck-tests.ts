@@ -100,7 +100,7 @@ type CreateTuple<L, V = string> =
               return err({ stack: '/blah', code: 500 })
           }
         })
-    });
+    })();
 
     (function it(_ = 'Infers new ok type when returning both Ok and Err (same as initial)') {
       type Expectation = Result<number, unknown>
