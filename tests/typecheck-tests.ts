@@ -66,7 +66,7 @@ type CreateTuple<L, V = string> =
         .andThen((val) => err<string, string[]>(['oh nooooo']))
     });
 
-    (function it(_ = 'Infers error type when returning disjoint types (native scalar types)') {
+    ;(function it(_ = 'Infers error type when returning disjoint types (native scalar types)') {
       type Expectation = Result<unknown, string | number | boolean>
 
       const result: Expectation = ok<number, string>(123)
@@ -80,7 +80,7 @@ type CreateTuple<L, V = string> =
               return err(false)
           }
         })
-    });
+    })();
 
     (function it(_ = 'Infers error type when returning disjoint types (custom types)') {
       interface MyError { 
