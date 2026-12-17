@@ -375,7 +375,7 @@ type CreateTuple<L, V = string> =
                 return ok(false)
             }
           })
-    });
+    })();
 
     (function it(_ = 'Infers new type when returning both Ok and Err') {
       const initial = err<string, number>(123)
