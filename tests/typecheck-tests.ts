@@ -352,7 +352,7 @@ type CreateTuple<L, V = string> =
       const result: Expectation = ok<'yo', number>('yo').orElse<'yo', string>(val => {
         return err('yo')
       })
-    });
+    })();
 
     (function it(_ = 'Creates a union of ok types for disjoint types') {
       type Expectation = Result<string | number, boolean>
