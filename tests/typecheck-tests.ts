@@ -1339,7 +1339,7 @@ type CreateTuple<L, V = string> =
 
       const assignableToCheck: Expectation = result;
     });
-  })
+  })()
 });
 
 
