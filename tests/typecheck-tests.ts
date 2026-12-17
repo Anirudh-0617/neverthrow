@@ -299,7 +299,7 @@ type CreateTuple<L, V = string> =
               return err(1)
           }
         })
-    });
+    })();
 
 
     (function it(_ = 'infers the err return type with multiple returns (same type) ') {
