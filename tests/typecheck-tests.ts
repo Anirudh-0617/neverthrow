@@ -190,7 +190,7 @@ type CreateTuple<L, V = string> =
 
       const result: Expectation = ok<number, MyError>(123)
         .andThrough((val) => err<string, string[]>(['oh nooooo']))
-    });
+    })();
 
     (function it(_ = 'Infers error type when returning disjoint types (native scalar types)') {
       type Expectation = Result<number, string | number | boolean>
