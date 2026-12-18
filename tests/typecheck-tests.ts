@@ -1340,7 +1340,7 @@ type CreateTuple<L, V = string> =
       const assignableToCheck: Expectation = result;
     });
   })
-});
+})();
 
 
 (function describe(_ = 'ResultAsync') {
