@@ -177,7 +177,7 @@ type CreateTuple<L, V = string> =
       type Expectation = Result<number, MyError>
 
       const result: Expectation = ok<number, MyError>(123)
-        .andThrough((val) => err<string, MyError>({ stack: '/blah', code: 500 }))
+        .andThrough((val) => err<string, MyError>({ stack: '/blah', code: 500 }));
     });
 
     (function it(_ = 'Creates a union of error types for disjoint types') {
