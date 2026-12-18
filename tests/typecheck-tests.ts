@@ -206,7 +206,7 @@ type CreateTuple<L, V = string> =
               return err(false)
           }
         })
-    });
+    })();
 
     (function it(_ = 'Infers error type when returning disjoint types (custom types)') {
       interface MyError { 
