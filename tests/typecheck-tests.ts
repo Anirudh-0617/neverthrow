@@ -166,7 +166,7 @@ type CreateTuple<L, V = string> =
 
       const result: Expectation = ok<number, string>(123)
         .andThrough((val) => err('yoooooo dude' + val))
-    });
+    })();
 
     (function it(_ = 'Combines two equal error types (custom types)') {
       interface MyError { 
