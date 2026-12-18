@@ -410,8 +410,9 @@ export class Ok<T, E> implements IResult<T, E> {
     throw createNeverThrowError('Called `_unsafeUnwrapErr` on an Ok', this, config)
   }
 
-  // eslint-disable-next-line @typescript-eslint/no-this-alias, require-yield
   *[Symbol.iterator](): Generator<Err<never, E>, T> {
+    // An Ok never yields an Err; delegating to an empty iterable keeps that behavior
+    yield* ([] as unknown) as Generator<Err<never, E>, void, unknown>
     return this.value
   }
 }
